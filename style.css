@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    max-width: 800px;
+    margin: 0 auto; 
+    padding: 20px;
+}
+
+.contenedor-formulario {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px black; 
+}
+
+h2 {
+    color: blueviolet;
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.grupoInputs {
+    margin-bottom: 15px;
+}
+
+.grupoInputs label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: grey;
+}
+
+.grupoInputs input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    font-size: 14px;
+    transition: border-color 0.5s;
+}
+
+.grupoInputs input:focus {
+    border-color: blueviolet;
+}
+
+
+.error-mensaje, .mensaje-error, #nombre-error, #dni-error, #fechaDeNacimiento-error {
+    color: red; 
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+#mensaje-exito, .mensaje-exito {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%; 
+    font-weight: bold;
+    transition: background-color 0.5s;
+}
+
+#enviar {
+    background-color: blueviolet;
+    color: white;
+}
+
+#enviar:hover {
+    background-color: violet;
+}
+
+#botonPreguntas {
+    background-color: lightblue;
+    color: white;
+}
+
+#botonPreguntas:hover {
+    background-color: darkblue;
+}
+
+#respuestas {
+    margin-top: 15px;
+}
+
+#respuestas ul {
+    background-color: white;
+    padding: 15px 15px 15px 30px;
+    border-radius: 6px;
+    list-style-type: square;
+}
+
+#respuestas li {
+    margin-bottom: 8px;
+    color: black;
+}
